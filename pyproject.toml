@@ -1,0 +1,36 @@
+[project]
+name = "evalasr"
+version = "1.0.0"
+description = "A tool for evaluation Automatic Speech Recognition with multiple available metrics including evaluation on enitiies"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0 License" }
+authors = [
+    { name = "Iuliia Thorbecke", email = "julia.nigmatic@gmail.com" },
+]
+dependencies = [
+    "Levenshtein",
+    "loguru",
+    "numpy",
+    "typer",
+    "regex",
+    "termcolor",
+    "texterrors"
+]
+
+[project.optional-dependencies]
+api = [
+    "fastapi>=0.100",
+    "uvicorn[standard]>=0.20",
+    "python-multipart>=0.0.9",
+]
+
+[project.scripts]
+evalasr = "evalasr.cli:cli"
+
+[project.urls]
+Homepage = "https://github.com/yunigma/evalasr"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

@@ -1,0 +1,871 @@
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_091112-A--000000-000377 oscar kilo papa mike bravo descend flight level one hundred
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_091112-B--000379-000685 level one hundred oscar kilo papa mike bravo
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_120512-A--000000-001082 oscar kilo kilo echo alfa praha radar identified climb flight level one hundred ifr flight starts now time zero five cleared to destination via flight plan route
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_121325-A--000000-000348 ryanair seven three alfa hotel turn left heading three six zero
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_121325-B--000348-000578 ryanair seven three alfa hotel
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_130407-A--000000-000348 oscar kilo kilo uniform november proceed direct baltu
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_130407-B--000348-000670 proceed direct baltu oscar kilo kilo uniform november
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_140929-A--000000-000587 eurowings seven alfa bravo turn right heading two one zero cleared ils approach runway two four report established
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_140929-B--000589-001187 -ding two one zero cleared for the ils two four report established eurowings seven alfa bravo
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_161808-A--000000-000560 oscar mike papa turn right heading zero two zero cleared ils approach runway zero six speed maximum one six zero knots
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_161808-A--001346-001504 i do confirm
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_161808-D--000590-001346 right heading zero two zero cleared ils approach zero six and maximum one six zero speed confirm
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_174652-A--000476-000944 lufthansa eight hotel romeo praha radar good evening identified
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_174652-A--000944-001211 climb to flight level one six zero
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_174652-B--000000-000467 good evening lufthansa eight hotel romeo passing two thousand five hundred climbing five thousand
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_174652-B--001211-001526 lufthansa eight hotel romeo climb flight level one six zero
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201025_213836-A--000000-001017 skytravel two eight two seven and there is closed echo airspace below flight level one hundred so if you wish to avoid class echo airspace next descend in two zero miles
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_105217-A--000000-000409 speedbird eight five five praha radar identified climb flight level one six zero
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_105217-B--000409-000734 one six zero speedbird eight five five
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_105855-A--000000-000420 skytravel three five juliett turn right heading one eight zero vectoring for spacing
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_105855-B--000420-000828 turning right heading one eight zero skytravel three five juliett
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_114352-A--000000-000396 oscar kilo papa romeo mike turn right heading zero six zero
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_114352-B--000396-000816 zero six zero right turn oscar papa romeo mike
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_130708-A--000000-000640 air_france one zero eight zulu standby now descend to descend flight level seven zero
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_130708-B--000659-000859 air_france one zero eight zulu
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_142311-A--000000-000375 ryanair nine two bravo quebec turn right heading zero nine zero
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_142311-B--000380-000689 nine zero degrees ryanair nine two bravo quebec
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_144339-A--000496-001132 skytravel four three two papa dobre_odpoledne praha radar identified climb flight level one six zero
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_144339-B--000000-000478 radar dobre odpoledne skytravel four three two papa passing nineteen hundred climbing to five thousand
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_144339-B--001132-001424 climb to flight level one six zero skytravel four three two papa
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_145941-A--000349-001153 oscar kilo hotel hotel hotel affirm one holding and then it should be possible to follow ils runway zero six
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_145941-G--000000-000349 oscar kilo triple hotel please confirm one more holding
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_145941-G--001153-001308 roger thank you
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_161349-A--000252-000693 csa one delta zulu roger contact ruzyne tower one three four decimal five six zero
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_161349-B--000000-000252 radar csa one delta zulu established
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_161349-B--000789-001121 three four five six zero csa one delta zulu pekny_den
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_204323-A--000285-000721 ups two nine five contact tower frequency one three four five six zero bye
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_204323-B--000000-000212 ups two nine five established
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_204323-B--000797-000955 ups two nine five good night
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201026_205056-A--000000-000677 klm seven three whiskey maintain present heading for vectoring for ils approach runway two four and reduce your speed now below two six zero knots
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201027_121714-A--000000-000802 oscar kilo uniform tango charlie re- release from frequency flying information service available at one two six decimal one praha information dobry den
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201027_125731-A--000573-000716 that's it bye bye
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201027_125731-D--000000-000573 one one eight decimal one six five zero
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201028_072404-A--000000-000300 oscar kilo tango oscar papa proceed direct lanux
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201028_072404-G--000300-000608 direct lanux oscar kilo tango oscar papa
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201028_092412-A--000000-000564 oscar uniform romeo turn left heading two seven zero cleared for ils approach runway two four
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201028_092412-G--000575-001095 turn left to seven zero cleared for ils runway two four oscar uniform romeo
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201028_095055-A--000000-000444 lufthansa nine tango papa contact praha radar one two zero decimal two seven five bye bye
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201028_095055-G--000444-000781 lufthansa nine tango papa two zero two seven five bye
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201028_131433-A--000967-001463 oscar kilo uniform tango charlie dobry den praha radar identified
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201028_131433-A--001465-002063 climb flight level seven zero and cleared to destination benesov via flight plan route
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201028_131433-A--002065-002486 ifr flight starts now time one three one four
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201028_131433-G--000000-000967 praha radar oscar kilo uniform tango charlie dobry den passing three thousand nine hundred climbing flight level seven zero inbound vlasim ready for ifr
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201028_151125-A--000000-000444 csa one delta zulu descend flight level one hundred no speed restrictions
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201028_151125-G--000444-000934 descending flight level one hundred free speed csa one delta zulu
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201029_051226-B--000180-000300 sorry go ahead
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201029_051226-B--000698-001140 one two zero two seven five ahoj klm one three five zero
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201029_051226-H--000000-000180 klm one three five zero
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201029_051226-H--000300-000696 yeah contact radar one two zero two seven five ahoj
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201029_075414-A--000000-000934 oscar kilo tango uniform romeo praha radar hello identified climb to flight level seven zero and standby for ifr
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201029_075414-B--000936-001379 climbing to flight level seven zero oscar kilo tango uniform romeo
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201029_094626-A--000000-000546 lufthansa nine tango papa contact praha radar one two zero decimal two seven five good bye
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201029_094626-B--000546-000936 one two zero two seventy five bye-bye nine tango papa
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201029_151332-A--000073-000801 oscar kilo mike charlie charlie praha radar dobry den you are identified flight level seven zero after baltu proceed to benesov
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201029_161709-A--000000-000564 time_air six nine zero juliett contact ruzyne tower one three four decimal five six zero hezky_vecer ahoj
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201029_161709-B--000564-001024 one three four five six zero time_air six nine zero juliett bye diky
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201029_205125-A--000000-000468 and klm seven three whiskey reduce speed one six zero knots till four dme
+atco2_test-set-1h_LKPR_RUZYNE_Radar_120_520MHz_20201029_205125-B--000468-000738 sixty to four dme klm seven three whiskey
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201025_090915-A--000000-000204 say again the departure we for us
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201025_090915-D--000204-000643 it is baltu four alfa to climb five thousand feet
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201025_101021-A--000418-000650 ryanair seven romeo mike line up runway two four
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201025_101021-B--000000-000379 ryanair seven romeo mike route reaching and holding runway two four we are ready for departure
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201025_101021-B--000678-000940 line up and wait runway two four ryanair seven romeo mike
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201025_144043-A--000334-000742 eurowings one tango kilo ruzyne tower good afternoon go ahead
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201025_144043-A--001212-002051 unfortunately with delay because there are five aircraft on runway zero six landing
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201025_144043-B--000000-000332 ruzyne tower hello again eurowings one tango kilo
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201025_144043-B--000744-001212 just a question do you think there any chance to get runway two four for departure
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201025_144043-B--002051-002237 okay copy thank you
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201025_204809-A--000476-000898 trans_europe four two one dobry_vecer ruzyne tower continue approach runway two four
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201025_204809-B--000006-000401 ruzyne tower trans_europe four two one dobry_vecer establish localizer two four
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201025_204809-B--000924-001218 continue approach runway two four trans_europe four two one
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201026_091524-A--000936-001200 ryanair one juliett uniform dobry den continue approach
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201026_091524-B--000012-000860 tower dobre_dopoledne ryanair one juliett uniform becoming fully established ils runway two four speed maximum one eighty
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201026_091524-B--001249-001420 continue approach ryanair one juliett uniform
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201026_143955-A--000000-000859 dream_team four zero four kilo taxi charlie lima and quebec behind follow me car to stand sierra three
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201026_153217-A--000566-000896 oscar kilo charlie tango papa line up runway two four and wait
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201026_153217-B--000913-001254 line up runway two four and wait oscar kilo charlie tango papa
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201026_160035-A--000000-000852 silesia seven six two continue charlie lima quebec quebec five behind follow me stand mike one bravo
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201027_135214-B--000000-000482 ryanair one bravo alfa stand five seven qnh one zero one two request engine start
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201027_135224-A--000000-000310 ryanair one bravo alfa startup is approved
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201027_135224-B--000368-000548 startup approved ryanair one bravo alfa
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201027_213741-A--000000-001286 okay quality four zero nine one ruzyne tower information lima qnh one zero one four time check three seven cleared to liege baltu four alfa departure initial climb five thousand feet and squawk one thousand
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201028_103443-A--000000-000468 csa nine one eight taxi holding point runway two four to the right via delta bravo
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201028_103443-C--000468-000839 taxi delta bravo holding point two four csa nine one eight
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201028_111034-A--000000-000784 emirates one three nine taxi via foxtrot cross runway one two golf juliett stand one four alfa
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201028_111034-B--000784-001355 taxi via foxtrot cross runway one two golf juliett stand one four alfa emirates one three nine
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201028_152306-A--000668-001314 dobry den csa one delta zulu ruzyne tower runway two four cleared to land wind two two zero degrees one four knots
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201028_152306-B--000000-000668 ruzyne tower csa one delta zulu dobry_podvecer established localizer two four
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201028_152306-B--001316-001771 are cleared to land runway two four csa one delta zulu
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201029_205008-A--000000-000507 ruzyne tower ups two nine five ils two four nine miles
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201029_205008-A--001193-001413 runway two four cleared to land ups two nine five
+atco2_test-set-1h_LKPR_RUZYNE_Tower_134_560MHz_20201029_205008-B--000509-001193 good evening ups two nine five ruzyne tower runway two four cleared to land wind two three zero degrees one three knots
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201026_092727-A--000000-000337 oscar kilo echo lima alfa climb to flight level seven zero
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201026_093600-A--000000-000536 oscar kilo india foxtrot romeo contact praha radar one two seven decimal five eight zero bye
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201026_111634-A--000000-000395 oscar kilo echo lima alfa confirm proceeding to tango bravo four zero two
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201027_095221-E--000000-000731 oscar kilo bravo alfa lima after bukap descend to three thousand feet cleared rnp approach runway two seven report established
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201027_114659-H--000000-000858 oscar kilo bravo alfa lima request shortcut to vlasim if possible
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201027_140348-A--000000-000861 kilo lima papa victor standby for runway zero nine for now follow tumka four charlie arrival due to departure from brno
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201028_090451-A--000000-000463 oscar kilo mike charlie charlie after the low approach climb straight ahead four thousand feet
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201028_090451-B--000473-000922 after approach climb straight ahead four thousand feet oscar kilo mike charlie charlie
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201028_132938-A--000000-000200 oscar tango charlie roger
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201028_132938-A--000200-000798 oscar kilo kilo kilo whiskey information mike qnh one zero one six tumka four charlie arrival
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201028_135638-A--000000-000451 oscar kilo kilo kilo whiskey descend to five thousand feet qnh one zero one six
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201028_135718-A--000000-000348 oscar kilo delta sierra india turn left heading one zero zero
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201028_135718-B--000348-000638 left heading one zero zero oscar kilo delta sierra india
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201029_101954-B--000000-000587 sierra papa foxtrot lima foxtrot contact wien radar one two five decimal one seven five good bye
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201029_113918-A--000000-000227 oscar kilo mike delta hotel pass your message
+atco2_test-set-1h_LKTB_BRNO_Approach-Radar_127_350MHz_20201029_113918-G--000227-000824 is it okay for you if we maintain four nautical miles left-hand track all the way down to benesov
+atco2_test-set-1h_LKTB_BRNO_Ground_125_430MHz_20201028_171509-G--000043-000822 warsaw radar belavia eight seven zero good evening flight level three five zero inbound bigu
+atco2_test-set-1h_LKTB_BRNO_Tower_119_605MHz_20201027_000841-A--000000-000536 jump_run eight zero three vacate to the left taxi charlie alfa stand western apron
+atco2_test-set-1h_LKTB_BRNO_Tower_119_605MHz_20201027_112131-A--000000-000795 oscar kilo mike charlie charlie runway two seven cleared for low approach wind three two zero degrees five knots after low approach continue straight ahead climb to three thousand feet
+atco2_test-set-1h_LKTB_BRNO_Tower_119_605MHz_20201027_122331-A--000000-000497 romeo alfa zero one eight one seven your flight plan was suspended i am sending delay message
+atco2_test-set-1h_LKTB_BRNO_Tower_119_605MHz_20201028_140518-C--000000-000548 oscar kilo whiskey november lima information exprite vacating via bravo and taxi to foxtrot bravo affirm
+atco2_test-set-1h_LKTB_BRNO_Tower_119_605MHz_20201028_185619-A--000000-000536 oscar kilo foxtrot alfa oscar taxi to holding point runway two seven via alfa charlie
+atco2_test-set-1h_LKTB_BRNO_Tower_119_605MHz_20201029_060626-A--000420-000996 quality four zero eight nine turany tower good morning runway zero nine cleared to land wind is calm
+atco2_test-set-1h_LKTB_BRNO_Tower_119_605MHz_20201029_060626-B--000000-000420 tower good morning quality four zero eight nine fully established on the runway zero nine
+atco2_test-set-1h_LKTB_BRNO_Tower_119_605MHz_20201029_073731-A--000000-000297 oscar kilo charlie alfa papa squawk seven thousand good bye
+atco2_test-set-1h_LKTB_BRNO_Tower_119_605MHz_20201029_073731-G--000306-000528 squawk seven thousand good bye oscar kilo charlie alfa papa
+atco2_test-set-1h_LKTB_BRNO_Tower_119_605MHz_20201029_102129-A--000000-000639 oscar kilo alfa papa india vacate via taxiway whiskey cross runway two six and continue to the airclub
+atco2_test-set-1h_LKTB_BRNO_Tower_119_605MHz_20201029_102129-B--000639-001262 vacate via whiskey cross two six and vacate via the airclub oscar kilo papa india
+atco2_test-set-1h_LKTB_BRNO_Tower_119_605MHz_20201029_110511-A--000227-000588 oscar kilo foxtrot alfa sierra squawk seven thousand and good bye
+atco2_test-set-1h_LKTB_BRNO_Tower_119_605MHz_20201029_110511-B--000000-000227 oscar kilo foxtrot alfa sierra approaching zulu
+atco2_test-set-1h_LKTB_BRNO_Tower_119_605MHz_20201029_110511-B--000588-000816 squawk seven thousand good bye oscar foxtrot sierra
+atco2_test-set-1h_LKTB_BRNO_Tower_119_605MHz_20201029_180205-A--000000-000561 oscar kilo charlie alfa papa if able increase speed approaching traffic
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210419_153441-A--000023-000260 two bravo sierra to the left taxi with
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210420_142949-D--000007-000220 one zero one two runway two seven bye bye
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210420_151758-A--000009-000204 hotel echo x-ray number one runway two five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210421_083320-A--000022-000155 tango seven charlie lima mike sion
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210421_083624-A--000014-000219 hotel alfa papa you may leave the frequency bye bye
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210421_143604-D--000006-000149 hotel hotel x-ray go around
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210421_143604-E--000264-000310 hotel x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210422_061925-A--000011-000254 heli charlie zulu roger report ground completed
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210422_083102-D--000023-000347 hotel foxtrot oscar echo one at six thousand feet
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210422_083102-E--000432-000707 foxtrot oscar report echo two for runway two five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210422_155828-A--000651-000927 hotel x-ray quebec roger frequency change approved talk to you later
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210422_155828-B--000036-000533 and sion tower the hotel x-ray quebec we just continue toward the grande dixence
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210423_101040-A--000010-000215 hotel golf alfa report upon route
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210423_142801-A--000381-000515 hotel delta lima report echo two
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210423_142801-D--000020-000306 hotel alfa lima echo one four thousand six hundred feet
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210423_160618-A--000012-000140 sierra alfa papa sion ground hello
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210423_170457-D--000010-000309 hotel hotel lima november whiskey five thousand five hundred feet climbing
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210501_060848-A--000730-000934 victor oscar roger talk to you later
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210501_060848-D--000000-000702 sion victor oscar hook mission completed now landing victor call you before departure
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210501_060848-D--000961-001014 thank you
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210501_065354-A--000018-000449 hotel echo x-ray report downwind wind calm runway two five cleared for takeoff
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210501_072244-D--000002-000302 hotel echo x-ray roger taxi holding point bravo and report ready
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210501_073043-A--000009-000168 hotel echo x-ray number one
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210501_073043-D--000262-000412 number one hotel echo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210501_073256-A--000027-000384 hotel echo x-ray wind calm runway two five cleared touch and go
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210501_073256-D--000430-000649 runway two five cleared touch and go
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210501_073256-D--000674-000809 hotel echo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_051736-A--000014-000309 read back correct startup is approved qnh one zero one four
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_052351-A--000007-000528 runway two five call you passing one three thousand feet five thank you
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_060221-A--000019-000185 takeoff sierra number one
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_060221-D--000277-000418 number one hotel echo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_060505-A--000014-000412 hotel echo x-ray wind two six zero nine knots runway two five cleared for touch and go
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_060505-D--000429-000618 touch and go runway two five hotel echo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_060824-A--000059-000315 hotel echo x-ray downwind two five for touch and go
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_060829-A--000036-000231 hotel echo x-ray number one report final
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_060829-D--000252-000524 number one report final hotel echo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_061429-A--000003-000231 hotel echo x-ray downwind two five for touch and go
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_061433-A--000011-000216 hotel echo x-ray number one report final
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_061433-B--000225-000523 number one report final hotel echo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_061623-A--000007-000221 hotel echo x-ray final two five for touch and go
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_062014-A--000004-000247 hotel echo x-ray downwind two five for touch and go
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_062018-A--000015-000190 hotel echo x-ray number one report final
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_062018-D--000227-000444 number one report final hotel echo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_062238-D--000012-000218 hotel echo x-ray final two five for touch and go
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_062628-A--000010-000236 hotel echo x-ray number one report final
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_062628-D--000276-000482 number one report final hotel echo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_063447-A--000006-000423 hotel echo x-ray wind two six degrees nine knots runway two five cleared for touch and go
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_063447-D--000444-000700 cleared for touch and go runway two five hotel echo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_064029-A--000016-000233 hotel echo x-ray final two five for touch and go
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_065138-A--000598-000850 november alfa sierra taxi to holding point delta
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_065138-D--000013-000516 sion november seven one six alfa sierra alpine jet ready for taxi
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_065138-D--000905-001196 holding point november seven one six alfa sierra
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_065407-A--000010-000273 november alfa sierra line up runway two five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_065520-A--000018-000661 november alfa sierra wind two five zero degrees nine knots runway two five cleared for takeoff report one three thousand feet climbing
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_065622-A--000016-000312 hotel echo x-ray descending two five for full stop
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_065626-A--000009-000180 echo x-ray number one report final
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_065626-D--000204-000437 number one report final hotel echo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_065812-A--000005-000523 foxtrot lima delta hold position and make your run up at your present position qnh one zero one five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_065831-A--000039-000491 hotel echo x-ray wind two six zero degrees one zero knots runway two five cleared to land
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_065831-D--000545-000802 cleared to land runway two five hotel echo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_065945-D--000009-000239 we are not ready now foxtrot lima delta
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_070235-A--000013-000301 foxtrot lima delta taxi to holding point bravo runway two five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_070235-D--000313-000591 point bravo runway two five foxtrot lima delta
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_071049-D--000028-000557 sion tower bonjour b air nine five now establish on the ils runway two five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_071809-A--000020-000263 foxtrot lima delta join downwind runway two five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_071809-D--000306-000587 tourning downwind runway two five foxtrot lima delta
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_073058-A--000037-000484 foxtrot lima delta wind two five zero degrees one two knots runway two five cleared touch and go
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_092024-A--000045-000277 luxor two two hotel sion bonjour
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_114312-A--000019-000618 november hotel juliett vacate next left intersection golf and then taxi to holding point delta
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_121507-A--000017-000591 november hotel juliett the preceding traffic is joining downwind wind one correction two six zero degrees
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_121507-A--000592-001074 one nine knots runway two five cleared for takeoff report passing one three thousand feet and climb
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_122439-A--000009-000480 hotel echo x-ray wind two five zero degrees one eight knots runway two five cleared touch and go
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_122439-D--000532-000776 runway two five cleared touch and go hotel echo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_123002-A--000008-000270 hotel echo x-ray recleared full stop landing runway two five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_123002-D--000300-000547 recleared full stop runway two five echo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_134316-A--000007-000180 three five tango hotel alfa whiskey
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_134810-A--000028-000180 delta whiskey
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_134810-A--000206-000570 wind two five zero degrees two two knots runway two five cleared to land
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_134810-D--000619-000779 cleared to land hotel delta whiskey
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_145713-A--000319-000793 nine juliett lima wind two four zero degrees one seven knots runway two five cleared to land
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_145713-D--000019-000281 nine juliett lima three miles final departure
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_145713-D--000843-001050 runway two five cleared to land nine juliett lima
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_152026-A--000025-000608 uniform golf wind two four zero degrees one four knots runway two five clear takeoff right turn out climb approved report leaving
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_152026-D--000664-001009 cleared to takeoff right turn out and report leaving uniform golf
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_163416-A--000014-000284 hotel papa mike report downwind runway two five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_163416-D--000346-000574 roger downwind two five hotel papa mike
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_164016-A--000014-000451 hotel papa mike one speed visual control make one eighteen backtrack to vacate at alfa
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_164140-A--000039-000404 papa mike vacate to the left and then straight ahead until further advised
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_164140-D--000472-000787 the left and then straight ahead hotel papa mike
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_164218-A--000189-000834 lufthansa mike continue for what two zero meters and then will be first a yellow light to the right
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_164218-B--000003-000156 lufthansa mike which parking
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_164237-A--000028-000848 papa mike parking is tango one zero but it is with the knots facing to the east so if able make one eighty and to park back at parking one zero
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_164322-A--000011-000254 hotel papa mike perfect thank you very much
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210502_164322-D--000300-000512 thank you very much hotel papa mike
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_051653-D--000017-000483 departure own discretion two five next zero seven sorry for leaving heli hotel yankee
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_062127-A--000020-000158 india lima you may leave a toute
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_062134-A--000007-000391 hotel hotel yankee wind calm fato two five landing own discretion
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_071945-A--000012-000946 tango three six five sion tower hello q_h_n one zero two three report hotel november runway two five in use
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_071945-B--001000-001422 sion two three runway two five next hotel november for three six five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_080828-A--000007-000434 hotel lima tango roger standby i coordinate with military sector
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_081644-D--000008-000275 clouds four hundred feet for landing
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_081913-A--000006-000265 charlie papa to confirm you proceed to chermignon
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_082408-A--000798-001007 hello charlie juliett next report echo two
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_082408-B--000015-000714 hotel bravo kilo charlie juliett echo one five thousand and eight four thousand eight hundred feet
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_082722-D--000017-000241 next final two five hotel charlie juliett
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_083741-A--000012-000762 foxtrot lima delta sion bonjour qnh one zero two three wind calm runway two five cleared for takeoff report november whiskey
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_083922-A--000012-000208 thank you qnh is one zero two three
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_084629-D--000019-000469 roger hotel foxtrot kilo report whiskey qnh one zero two three
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_125509-A--000014-000589 hotel bravo papa golf bravo bonjour monsieur report echo one runway two five qnh one zero one nine
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_130604-A--000326-000468 nav_checker five one one hello
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_130604-B--000015-000259 affirmation nav_checker five one one good afternoon
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_140302-B--000023-000548 hotel bravo golf kilo echo one four thousand feet
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_140302-B--000570-000824 golf kilo thank you continue descend report echo two
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_141714-A--000273-000404 thank you sir continue approach
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_141714-D--000017-000252 tango three six six final runway two five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_141714-D--000465-000708 continue approach tango three six six
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_142013---000219-000377 affirmatif montana
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_142013-A--000000-000206 charlie zulu direction montana confirm
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_142013-A--000405-001058 merci two two zero degrees three knots four two zero seven qnh one zero one eight departure own discretion crossing climbing montana is approved
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_142105-A--000021-000725 hotel bravo kilo papa echo two one zero degrees four knots runway two five cleared takeoff report november whiskey
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_142210-D--000007-000193 thank you very much hotel golf kilo
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_143209-A--000011-000409 limajet two four nine lima copy line up and wait runway two five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_143209-B--000461-000719 line up and wait two five lima x-ray juliett
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_143715-A--000009-000802 lima mike juliett two four nine lima climb flight level one four zero maintain contact geneva arrival one three six two five five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_143715-A--001527-001639 merci au plaisir aurevoir
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_144924-A--000037-000930 sion tower good afternoon helicopter hotel bravo zulu yes india juliett is passing india ready for departure five two two five and then left turn and climbing direction vernayaz
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_145500-A--000747-001233 mosquito one five bravo correct and keep an eyes for glider activity north of the field
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_145500-B--000008-000720 passing one thousand one zero thousand feet in descent in the western sector mosquito one five bravo
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_145810-A--000388-000497 one five bravo thank you
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_145810-B--000006-000364 when passing ten thousand feet to four thousand feet mosquito one five bravo
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_150135-A--000257-000492 yes mosquito one five bravo are you turning base now
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_150135-A--000744-001198 sie- sierra golf kilo stop please hold position sorry sir hold position call you back
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_150135-B--000013-000227 it was for mosquito one five bravo
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_150135-B--000534-000706 turning base now mosquito one five bravo
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_150149-A--000015-000522 break break mosquito one five bravo two five zero degrees one zero knots runway two five cleared to land
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_150149-B--000590-000796 cleared to land runway two five mosquito one five bravo
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_151058-B--000005-000186 taxi going around nav_checker five one one
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_151517-A--000648-001061 heli hotel yankee report hotel echo golf echo qnh one zero one seven
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_151517-D--000026-000596 hotel yankee saint-martin six five thousand feet for landing fato
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_151530-A--000409-001039 heli hotel yankee qnh one zero one seven report hotel echo or golf echo at your discretion
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_151530-D--000012-000385 say again can you three by five heli hotel yankee
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_151822-A--000028-000252 heli charlie zulu report position altitude
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_151822-A--000644-001313 roger the traffic is now just exactly in the middle between echo one echo two four thousand six hundred feet
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_151822-D--000305-000615 le golf de montana three thousand two hundred
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_151837-A--000323-000584 roger able confirm behind
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_151837-D--000014-000287 heli charlie zulu we have the traffic in sight
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_151916-A--000018-000231 hotel golf kilo you may leave frequency bye bye
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_151946-A--000012-000584 heli charlie zulu wind two seven zero degrees nine knots crossing runway access five two two five landing on discretion
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_151946-D--000640-001053 crossing to landing five two two five landing on discretion heli charlie zulu
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_152011-A--000420-000752 nav_checker five one one roger what is next profile
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_152011-B--000007-000420 nav_checker five one one go around climbing five seven thousand feet
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_152953-A--000749-001131 india juliett report hotel sierra or golf sierra qnh one zero one seven
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_152953-D--000014-000749 hello tower helicopter india juliett hello again we are descending croix de coeur six thousand feet six thousand eight hundred feet descend to left five two
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_153902-A--000061-000551 foxtrot delta uniform line up and wait via intersection alfa qnh one zero one seven
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_153923-A--000117-000774 foxtrot delta uniform report november whiskey wind two seven zero degrees one zero knots runway two five cleared for takeoff
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_153923-B--000835-001364 cleared for takeoff two five foxtrot delta uniform thanks november whiskey
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_155852-A--000257-000290 roger
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_155852-B--000000-000206 we have the traffic in sight nav_checker five one one
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_160018-A--000009-000211 four two six redue two by five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_161046-A--000443-000931 three four two six two five zero degrees one two knots grass two five landing on discretion
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_161046-D--000014-000420 three four two six joining right hand downwind runway two five grass
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_161046-D--001046-001231 landing on my discretion three four two six
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_161854-A--000000-000239 helicopter tango oscar you may leave the frequency bye bye
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_161854-A--000496-000704 nav_checker five one one further climb is approved
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_161854-C--000748-000969 further climb approved again nav_checker five one one
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_161854-D--000289-000444 tango oscar leave the frequency bye bye
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_162417-A--000304-000696 nav_checker five one one five one one thank you report one zero miles
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_162417-B--000017-000258 nav_checker five one one established
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_162417-B--000753-001052 reported one zero miles nav_checker five one one
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_163635-A--000513-001231 thank you nav_checker five one one you can contact geneva delta on frequency one one nine decimal one seven five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_163635-B--000006-000454 nav_checker five one one reporting one thousand ten thousand feet
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_164624-D--000010-000318 sion tower hotel bravo kilo echo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_164649-A--000028-000459 hotel echo x-ray report echo one runway two five qnh one zero one seven
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210503_164649-D--000524-001121 qnh one zero one seven runway two five wilco hotel echo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_062720-A--000031-000429 tango three six five sion tower good morning air taxi holding point
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_062720-A--000607-000856 golf runway zero seven qnh one zero one eight
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_062720-D--000968-001491 instruction golf runway zero seven qnh one zero one eight tango three six five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_063202-D--000032-000567 tango three six five entering val d'heren four thousand three hundred feet climbing qnh one zero one seven six
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_065614-D--000041-000750 sion heli hotel bravo zulu charlie zulu we just upon val-d'annivier low altitude for hook mission established for one low altitude
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_070027-A--000004-000252 mosquito six zero echo ready to check
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_070942-A--000012-000247 tango three one three sion ground hello again taxi approved
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_095148-D--000000-000313 tango two one three taxi to parking is approved
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_100959-A--000032-000486 nav_checker five one one report passing one three thousand feet and climb four one seven thousand feet
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_100959-B--000529-000997 wilco nav_checker climbing one seven thousand will report
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_101442-A--000000-000575 nav_checker five one one contact sion approach one two six decimal eight two five talk to you later
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_101442-B--000628-000988 one two six eight two five talk to you later nav_checker five one one
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_102003-A--000302-000620 nav_checker five one one tower hello again report going around
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_102003-B--000010-000276 sion tower afternoon established
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_102805-A--000015-000364 nav_checker five one one report passing one three thousand feet and climb
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_102805-B--000396-000458 wilco
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_125034-A--000523-000746 c'est rentre you may leave frequency merci bonne soiree
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_125034-D--000071-000480 tango three one three col du sallest at eight thousand feet requested change
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_125034-D--000815-001158 leaving merci a toi et bonne soiree tango three one three
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_130255-D--000000-000256 sion ground bonjour hotel bravo kilo x-ray
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_134548-A--000016-000337 okay approximately fifteen minutes before starting thank you
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_152004-A--000409-000840 charlie zulu wind two five which is at one four knots fato two five landing on discretion
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_152004-D--000007-000374 charlie zulu seaching hotel sierra for landing fato two five
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_152004-D--000911-001175 landing on discretion fato two five charlie zulu
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_155421-A--000007-000213 nav_checker five one one good afternoon
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210504_155421-B--000268-001216 nav_checker five one one we are on the way to your airfield and i would like to know what is the actual ground base you have in your area
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_065954-A--000011-000312 november golf papa read back correct report for taxi
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_105917-A--000003-000215 tango three three five frequency change approved good bye
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_105917-D--000272-000371 good bye
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_110845-A--000309-000737 swiss airforce five two eight contact swiss radar one two four decimal two two five good bye
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_110845-B--000007-000252 passing one three thousand seven eight five two eight
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_110845-B--000785-001137 one two four two two five airforce five two eight aurevoir
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_112213-D--000008-000248 report on final bramois hotel yankee
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_115427-A--000012-000445 heli hotel yankee wind two four zero degrees one five knots five two two five landing on discretion
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_115427-D--000488-000788 landing on discretion five two two five hotel yankee
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_132136-A--000011-000480 b air nine five one startup approved runway two five qnh one zero one two report ready for taxi
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_132136-B--000545-000959 approved qnh one zero one two report ready for taxi b air nine five two
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_132913-A--000010-000250 b air nine five one stand by call you back
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_140831-A--000000-000227 no sorry you have to refound the flight plan sir
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_140831-D--000284-000716 okay we won't see company quickly to refound no problem technic
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_142343-A--000037-000200 vista_jet four six seven sion
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_142343-B--000258-000347 go ahead
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_143351-A--000800-000906 vista_jet four six seven
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_143351-B--000004-000791 takeoff runway two five seven miles from sion maximum one one thousand feet vista_jet four six seven
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_155803-A--000429-001032 hotel tango alfa report passing one three thousand feet wind two six zero degrees one zero knots runway two five cleared for takeoff
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_155803-D--000015-000376 bravo juliett tango alfa holding point delta two five we are fully ready
+atco2_test-set-1h_LSGS_SION_Ground_Control_121_7MHz_20210505_155803-D--001065-001476 cleared takeoff two five next report the one three thousand feet hotel tango alfa
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210415_103408-D--000044-000426 report base for runway zero seven or report hotel november
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210415_105647-A--000015-000244 hotel echo x-ray taxi to juliett parking approved
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210415_130657-A--000294-000769 heli charlie zulu next report zulu one local traffic helicopter on hook mission over chalet
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210415_130657-D--000033-000250 via charlie zulu hotel echo
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210415_130947-A--000547-000922 hotel charlie whiskey wind two three zero degrees eight knots runway two five just stop and go
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210415_131439-A--000016-000259 hotel bravo kilo echo x-ray exercises is approved
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210415_132357-A--000025-000394 hotel echo x-ray wind two seven zero degrees five knots runway two five cleared to land
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210415_133129-A--000017-000387 hotel echo x-ray wind two three zero degrees six knots runway two five cleared to land
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210420_065838-A--000011-000190 frequency change approved a_toute_a_l'heure
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210420_153053-A--000006-000268 hotel bravo three zero four nine sion tower good afternoon
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210421_082534-A--000011-000254 hotel bravo whiskey zulu hotel sion tower report
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210422_093222-D--000012-000174 looking out hotel oscar delta
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210423_083403-A--000017-000211 number two looking out for number one hotel hotel
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210423_093650-D--000016-000381 sion tower at departure echo two for turn bravo papa zulu
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210502_065945-D--000012-000312 we are not ready now foxtrot lima delta
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210502_113933-D--000011-000362 yes we are approaching two thousand feet left downwind
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210503_082715-A--000005-000540 hotel charlie juliett you passed echo two continue for direct approach as number one report final two five
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210503_082715-D--000606-000907 next final two five hotel charlie juliett
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210503_130038-A--000009-000175 three five five you may leave frequency a toute
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210503_130038-D--000183-000291 a toute three five five
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210503_130418-D--000009-000252 hotel golf bravo straight in two five number one
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210503_130423-A--000331-000516 golf bravo straight in two five number one
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210503_130423-B--000011-000311 hotel golf bravo is echo two at three thousand three hundred feet
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210503_130423-B--000516-000739 number one golf bravo
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210503_152021-A--000271-000690 nav_checker five one one roger qnh one zero one seven reported in and go
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210503_152021-B--000019-000252 next is bravo nav_checker five one one
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210503_153823-D--000010-000202 roger did you do a planification
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210503_162039-A--000007-000293 hotel hotel victor taxi is approved thank you sir bonne soiree
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210503_163156-D--000019-000176 affirm nav_checker five papa one
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210503_163156-E--000176-000246 roger
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210504_061821-A--000011-000276 heli oscar zulu frequency change approved schone
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210504_061821-D--000308-000446 beste schone heli oscar zulu
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210505_105333-A--000009-000200 roger station calling please pass your message
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210505_132607-A--000231-000337 victor oscar good afternoon
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210505_132607-D--000040-000210 helicopter heli victor oscar good afternoon
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210505_133612-B--000018-000324 one two four decimal two two five b air nine five one good bye
+atco2_test-set-1h_LSGS_SION_Tower_118_3MHz_20210505_140747-D--000009-000254 vista_jet four six seven we expect to descend
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210413_112637-A--000000-000651 fraction five seven six hotel descend to four thousand feet cleared a_r_p approach runway one four report airborne track established
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210413_160609-A--000000-000446 november mike alfa expect the ils one four with romeo circling to runway three two
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210413_161203-A--000000-000413 november mike alfa roger and you are recleared straight in ils approach one four
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210413_161649-A--000003-000509 november mike alfa vacate via charlie and how long do you stay
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210414_061440-A--000000-000376 quadriga one six three foxtrot descend to flight level seven zero
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210414_072005-A--000561-001046 hotel bravo charlie quebec sierra when departure low defined climb to flight level nine zero
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210414_072005-D--000006-000517 departure with hotel bravo charlie quebec sierra out of five thousand four eight zero
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210414_090744-D--000007-000423 swiss radar one three five six eight zero next seven five zero eight bye bye
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210414_122417-A--000028-000664 hotel tango uniform do you intend to cancelled the ifr flight before fribourg
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210414_134643-A--000014-000374 delta oscar victoria you are still on the bern arrival frequency
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210414_155314-D--000009-000662 hotel echo lima frequency change approved thank you good bye
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210414_160746-B--000011-000472 we will taxi to sector blue when ready hotel charlie november
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210414_160756-A--000037-000676 hotel bravo juliett leave out on route whiskey wind zero three zero degrees one zero knots runway three two cleared for takeoff
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210414_161919-A--000000-000363 hotel golf november on downwind runway three two to full stop
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210414_182516-A--000000-000561 hotel bravo juliett wind zero four zero degrees six knots runway three two cleared to land
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210415_073916-A--000000-000696 sunturk quebec sierra descend to flight level seven zero expect clearance four airwork about three miles before oskup
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210415_090549-A--000000-000523 papa golf yankee descend to four thousand feet cleared rnp approach one four report established final course
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210415_095230-A--000000-000433 november mike alfa vectoring for a short approach turn left heading two four zero
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210415_120016-A--000012-000505 hotel november x-ray ninety five crossing is approved qnh one zero two two
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210415_125332-A--000000-000548 hotel hotel lima echo we are at dme approach runway two four circling zero six report established
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210415_130024-A--000000-000388 hotel golf yankee rodger clearance after touch and go is available
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210415_142653-A--000000-000574 delta papa delta roger identified the crossing is approved qnh one zero two one
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210415_152428-A--000000-000324 oscar charlie kilo descend to five thousand feet qnh one zero two one
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210415_160311-A--000254-000390 kilo bravo victor bern
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210415_160311-B--000012-000250 bern approach hotel bravo kilo bravo victor
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210415_170152-D--000013-000798 oscar oscar papa charlie kilo it's for ifr fly to echo bravo charlie india we have information delta it is for startup and ifr clearance
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210415_173338-A--000902-001103 swiss airforce zero four two read back correct
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210415_173338-B--000000-000886 startup approved runway one two qnh one zero two one to destination morning three zero departure flight level one hundred and squawk one thousand swiss airforce zero four two
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210416_061750-B--000000-001233 tower bern hotel bravo kilo golf november blue parking vfr local as plan route whiskey information november request taxi
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210416_072155-A--000000-000900 riga quebec lima traffic single engine at your ten o'clock position four miles crossing from left to right at five thousand five hundred feet
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210416_084747-A--000009-000339 hotel india alfa until four miles maintain one hundred knots or greater
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210416_090122-A--000861-000951 one point zero standby
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210416_090122-A--000973-001355 delta alfa uniform the field is at your two o'clock position four miles confirm in sight
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210416_090122-A--001692-002143 delta alfa uniform further descend at your discretion cleared visual approach runway three two
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210416_090122-A--002399-002815 delta alfa uniform radar service terminated contact tower one two one decimal zero two five
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210416_090122-A--003215-003249 good night
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210416_090122-B--001376-001664 affirm we descend flight and we are ready for visual delta alfa uniform
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210416_090122-B--002171-002391 cleared for visual approach three two delta alfa uniform
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210416_090122-B--002817-003185 radar terminates and one two one zero two five bis_spater delta alfa uniform
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210416_132948-A--000342-000587 hotel golf yankee roger report your program in bern
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210416_132948-B--000000-000334 hotel golf yankee we appreciate the shortcut
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210418_083338-A--000484-000636 papa foxtrot that is approved
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210418_083338-B--000000-000484 papa foxtrot approaching bern city request to make an orbid over the bundeshaus
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210418_083338-B--000636-000846 orbit approved hotel papa foxtrot
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210418_152915-A--000006-000270 hotel november lima for the time being remain on this frequency
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210419_091544-A--000000-000350 hotel quebec yankee crossing completed frequency change approved good bye
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210420_090959-A--000250-000401 hotel hotel bravo thank you
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210420_090959-B--000000-000250 hotel hotel bravo seven thousand feet
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210421_165346-A--000355-000512 roger taxi to blue parking
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210421_165346-B--000000-000343 hotel delta lima runway vacated on delta
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210421_165346-B--000541-000760 blue parking hotel delta lima
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210424_150535-A--000007-000497 hotel golf echo do you want to stay at level one hundred or are you able to descend
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210424_180809-A--000425-000606 hotel oscar yankee orbit right approved
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210424_180809-D--000013-000390 hotel oscar yankee request orbit to the right for spacing
+atco2_test-set-1h_LSZB_BERN_Approach_127_3MHz_20210425_162033-A--000021-000808 hotel delta lima via bravo then taxi your discretion blue sector if it is full green four is available
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_093520-A--000000-000578 hotel golf delta wind zero four zero degrees seven knots runway one four cleared for takeoff
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_095907-A--000000-001348 hotel bravo charlie juliett bern tower traffic single engined just departed runway one four outbound route sierra opposite and to compose my route sierra to join right downwind runway one four qnh one zero two seven
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_102305-A--000013-000646 hotel golf sierra can offer you only one touch and go then upon route whiskey due to it's launch time there are no circuits approved
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_103222-A--000008-000480 hotel golf november wind zero six zero degrees nine knots runway one four cleared to land
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_110527-A--000293-000497 hotel golf papa frequency change approved
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_110527-B--000003-000293 hotel golf papa leaving ctr direction november
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_111807-A--000000-000640 hotel bravo lima victor bravo bern tower hello taxi to holding point bravo runway one four qnh one zero two seven
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_112156-A--000000-000587 hotel victor bravo roger behind traffic on final backtrack runway one four behind
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_114456-A--000810-001384 hotel bravo zulu whiskey juliett berne tower hello again enter control zone via route zulu qnh one zero two seven
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_114456-B--000000-000810 berne tower hello again helicopter hotel bravo zulu whiskey juliett uttigen two thousand three hundred
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_123724-A--000000-000649 hotel golf oscar wind zero seven zero degrees one zero knots runway one four cleared touch and go
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_124002-A--000708-001048 hotel golf oscar make left-hand circuit is approved runway one four
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_124002-B--000016-000657 takeoff golf oscar upwind two thousand one hundred feet request left-hand circuit runway zero six for another and last touch and go
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_124225-A--000000-000433 hotel golf oscar number two number one short final runway one four
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_124320-A--000008-000755 hotel bravo sierra golf romeo bern tower into control by route november join mid left downwind runway one four qnh one zero two seven
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_125843-A--000000-000401 hotel golf papa make a one eighty stay clear of the runway taxi to holding point foxtrot
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_132353-A--000000-001451 hotel bravo kilo golf november berne tower hello qnh one zero two seven enter via route zulu runway three two in use traffic rega helicopter just abeam gerzensee leaving direction thun indicating four thousand five hundred feet not verified opposite
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_132431-A--000633-000849 rega one zero frequency change approved schone_nami
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_132431-B--000000-000633 ] we have the traffic in sight rega one zero we leave the control zone schone_namittag
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_132952-A--000056-000468 thank you break break hotel golf oscar helicopter on your right-hand side we will cross behind you
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_132952-D--000505-000638 unk hotel golf oscar
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_133125-A--000000-000484 hotel golf sierra roger i understood one touch and go than one circuit again touch and go then whiskey
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_133435-A--000000-000651 hotel golf sierra after echo one join right-hand base runway three two as number one and expect left-hand circuit
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_140554-A--000000-000376 hotel yankee x-ray make one orbit to the left report completed
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_141321-A--000000-001219 delta charlie kilo victor india tower hello qnh one zero two seven startup approved runway three two cleared destination malta via the mebox three bravo departure
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_141321-A--001258-001976 zulu one four one transition climb initially five thousand feet squawk two seven six zero
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_141529-A--000000-000389 hotel yankee x-ray wind zero three zero degrees eight knots runway three two cleared to land
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_141529-B--000407-000708 runway three two clear to land hotel x-ray
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_144653-A--000000-001136 hotel quebec juliett traffic piper single engine position three miles south of your position proceeding towards willisau four thousand feet indicating not verified
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_144903-A--000875-001537 hotel bravo kilo golf november bern tower qnh one zero two six and arrival route zulu to join final runway three two
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_144903-B--000014-000852 bern tower hello again hotel bravo kilo golf november zulu five thousand feet descending information charlie for landing by route zulu
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_145507-A--000000-000459 hotel echo lima affirm remain on my frequency you are still within the t_m_a
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_161649-A--000000-000497 november mike alfa vacate via charlie and how long do you stay
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210413_165415-A--000024-000682 hotel bravo november bravo hotel crossing direction grenchen four thousand five hundred feet is approved qnh one zero two six
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_063449-D--000028-000345 hotel whiskey alfa taxi to holding point bravo runway one four
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_063757-A--000000-000364 hotel whiskey alfa wind is calm runway one four cleared for takeoff
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_064609-A--000000-000664 hotel romeo oscar roger crossing direction echo at four thousand feet is approved qnh bern one zero two five
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_072026-A--000009-000661 hotel bravo papa november lima this bern tower contact thun on one two three decimal two five five
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_073411-A--000000-000313 hotel quebec mike i confirm cleared to land runway one four
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_073805-A--000009-000364 hotel hotel golf next left via delta to blue sector
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_081657-A--000000-000875 hotel echo echo please control zone via route zulu wind zero four zero degrees seven knots runway one four cleared for takeoff
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_092138-A--000000-000600 hotel golf november wind zero one zero degrees one zero knots runway one four cleared to land
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_093450-A--000008-000380 tango three three one number one is now on the right base
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_094052-A--000000-000574 hotel golf oscar wind check zero two zero degrees one one knots can you still accept one four
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_094938-A--000168-000977 heli lima juliett join mid left heli circuit three two land at own discretion swiss helicopter wind zero four zero degrees one zero knots
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_094938-D--000013-000149 say again heli lima juliett
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_103845-A--000005-000473 roger bravo three zero four three affirm climb maximum five thousand five hundred feet
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_125328-A--000000-000612 heli oscar alfa traffic wise the runway three two is available but the wind is one zero zero degrees with one zero knots
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_132458-A--000000-000420 tango three one eight roger you can already change frequency have a nice day
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_151418-D--000023-000580 hotel whiskey echo now three thousand two hundred feet and leave the command for seven thousand frequency change approved
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210414_162817-A--000000-000337 hotel oscar qnh one zero three taxi three two intersection foxtrot
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210415_122910-A--000451-000909 heli india echo land on discretion swiss helicopter wind zero seven zero degrees six knots
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210415_122910-D--000007-000361 heli india echo hotel whiskey three thousand six hundred feet
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210415_123557-D--000428-000957 heli charlie papa traffic landing aircraft soon departing runway three two air bound route echo opposite
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210415_124802-D--000019-000791 hotel golf oscar lift control lima route sierra wind zero four zero degrees one three knots runway three two cleared for takeoff
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210415_125054-D--000005-000670 yeah of course than you can expect vfr circuits after touch and go report taking off romeo circling
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210415_130747-A--000625-001150 hotel bravo kilo golf yankee from november good afternoon next report breaking off a city circling three two one
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210415_134139-A--000243-000747 sierra november expect landing clearance shortly traffic on the runways departing three top on to the west
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210415_134749-A--000622-000849 hotel oscar foxtrot frequency change approved
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210415_134749-B--000000-000618 hotel oscar foxtrot whiskey four thousand five hundred feet request to leave frequency
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210415_140747-A--000316-000756 hotel papa golf wind zero four zero degrees eight knots runway three two cleared to land
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210415_140747-B--000000-000299 hotel papa golf turning base runway three two
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210415_140747-B--000770-000971 three two cleared to land hotel papa golf
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210416_082152-A--000035-000575 hotel golf papa continue on the runway vacate via charlie then taxi your discretion blue sector
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210416_083545-A--000054-000468 heli oscar bravo are you ready for expedition crossing otherwise you have to hold on
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210418_114748-A--000352-000664 hotel golf papa frequency change approved bis_spater ciao
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210418_185745-A--000000-000401 hotel lima sierra during night time visual departure is not possible
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210419_090344-A--000283-000548 hotel echo echo frequency change approved good bye
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210419_090344-B--000000-000250 hotel bravo tango echo echo leaving ctr
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210419_092415-A--000181-000422 hotel golf papa frequency change approved good bye
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210419_092415-B--000000-000176 roger hotel golf papa
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210419_092415-B--000422-000660 okay good bye hotel golf papa
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210419_124328-A--000000-000676 roger break break heli delta quebec after hotel whiskey cross via berne city then hotel echo
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210420_062521-A--000000-000839 hotel golf papa number two number one is the company on now left-hand base and still two helicopters low altitude over the city
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210420_062521-B--000851-001387 looking up for helicopter and number one not in sight at the moment and a number two papa golf papa
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210420_090730-A--000196-000523 golf oscar roger turn base behind he will do a go around over threshold
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210420_090730-B--000000-000192 number one in sight hotel golf oscar
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210420_122956-A--000298-000785 hotel golf oscar at mid downwind make an orbit to the left report completed
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210420_125136-A--000000-000649 hotel bravo zulu oscar bravo berne tower enter control zone via route whiskey and say your program again
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210421_094113-A--000000-000705 hotel golf papa unknown vfr traffic a helicopter at your eleven o'clock position two miles same altitude opposite direction
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210421_115837-A--000243-000400 hotel charlie quebec roger
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210421_115837-B--000000-000229 hotel charlie quebec breaking off to the left
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210421_123703-A--000180-000324 hotel hotel oscar
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210421_123703-B--000000-000180 we have the traffic in sight as well hotel hotel oscar
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210421_162453-A--000000-000401 hotel bravo sierra charlie papa berne tower is it for startup or for taxi
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210422_140356-A--000000-000548 hotel bravo zulu sierra november berne tower enter via route hotel whiskey qnh one zero one eight
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210423_060534-A--000000-000971 heli tango whiskey negative it's fine if you want you can monitor the frequency but it's up to you if you stay outside of ctr all the time
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210423_071332-A--000186-000401 hotel whiskey echo thank you follow behind
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210423_071332-B--000000-000169 number one in sight hotel whiskey echo
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210423_081639-A--000012-000646 hotel golf oscar traffic rega helicopter just passed hotel echo joining the left-hand heli circuit direction one four
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210423_081639-B--000660-000996 helicopter in sight shall we proceed normally hotel golf oscar
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210423_091530-A--000204-000472 are you aware that you're now inside the ctr of berne
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210423_091530-D--000000-000204 zulu sierra go ahead
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210423_123112-A--000030-000542 hotel golf oscar charlie wait to proceed at least one miles out of track
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210423_130638-A--000227-000433 hotel mike november line up in sequence
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210423_130638-B--000000-000227 long approach hotel papa bravo
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210424_065548-A--000000-000484 hotel whiskey echo for the time being not available i will call you back
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210424_074539-A--000000-000798 hotel golf november zimi is not available anymore romeo eight two is now active do you want to proceed to sava instead
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210424_075638-A--000041-000364 hotel golf papa is calling confirm
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210424_075638-A--000977-001135 ja that is copied roger hold position
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210424_082145-A--000000-000388 hotel kilo delta the advised traffic is now over whiskey one
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210424_082532-A--000023-000405 hotel bravo sierra charlie tango bern tower hello taxi via kilo to terminal north
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210424_083144-A--000000-000312 hotel hotel oscar roger say again the number of the glider
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210424_084133-A--000000-000523 hotel bravo charlie golf india taxi to blue station to fuel station approved from blue parking
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210424_130512-A--000000-000721 hotel bravo juliett traffic a husky is approaching gerzensee right now behind you and same direction
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210424_132821-A--000000-000484 hotel kilo delta now to whiskey one is approved if you remain outside romeo eight two
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210424_151756-B--000000-000300 frequency change approved bye bye have a nice evening hotel quebec mike
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210424_164323-A--000293-000822 sure no worries it is fine for me but just for the next time then maybe not get a confusion
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210424_164323-D--000127-000259 one second
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210424_164323-D--000822-000897 ok
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210425_074052-A--000000-000664 hotel delta charlie advise traffic is now clear of you and frequency change approved
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210425_084853-A--000276-000583 hotel charlie papa frequency change approved bis spater
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210425_084853-B--000000-000276 hotel charlie papa below flight level one hundred
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210425_112657-A--000000-000622 hotel oscar yankee any time direct lyss approved traffic rescue helicopter passing muhleberg inbound to inselspital
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210425_112657-B--000624-001303 proceeding direct to lyss hotel oscar yankee and looking out for helicopter near inselspital
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210425_115720-A--000340-000420 heli whiskey charlie
+atco2_test-set-1h_LSZB_BERN_Tower_121_0MHz_20210425_115720-B--000000-000337 heli whiskey charlie hotel echo three thousand feet
+atco2_test-set-1h_LSZH_ZURICH_ApronN_121_85MHz_20210414_064241-A--000024-000438 oscar charlie kilo contact tower one one eight decimal one good bye
+atco2_test-set-1h_LSZH_ZURICH_ApronN_121_85MHz_20210414_081643-A--000007-000263 turkish two seven x-ray tower one one eight one bye bye
+atco2_test-set-1h_LSZH_ZURICH_ApronN_121_85MHz_20210414_110350-B--000000-000413 copy seven seven taxi on zulu and bravo hold short runway one six
+atco2_test-set-1h_LSZH_ZURICH_ApronN_121_85MHz_20210414_124259-B--000015-000426 ground hello royal air_maroc three five two stand echo four six fully ready
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_054811-A--000000-000376 november four charlie golf contact tower one one eight decimal one zero five
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_075710-A--000010-000376 united one three five apron hello pushback and startup is approved
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_080433-A--000028-000343 hotel bravo charlie hotel x-ray grutzli hold position call you back
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_080706-A--000000-000734 turkish six foxtrot lima is in hello taxi second right via inner foxtrot and mike to stand bravo three two
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_092130-A--000000-000536 turkish three whiskey quebec taxi via echo and echo seven hold short of runway one six
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_095157-A--000018-000476 klm nine four foxtrot on echo seven hold short of runway one six
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_100142-A--000028-000380 alitalia five seven one apron hello pushback and startup is approved
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_102855-A--000000-000523 dagobert one five five three roger are you able to depart from intersection echo
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_103310-A--000000-000523 dagobert one five five three to confirm on taxiway echo hold short runway one zero
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_111307-A--000000-000625 roger then taxi via all alfa and echo on taxiway echo hold short runway one zero
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_114326-A--000007-000684 vista_jet four three seven turn left via taxiway alfa echo six hold short runway one six
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_133039-A--000000-000612 tango charlie november kilo alfa apron hello turn left via alfa yankee two ten foxtrot seven three
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_144341-A--000000-000472 delta tango tango taxi via alfa echo six hold short of runway one six
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_160214-A--000000-000459 fraction four nine eight alfa hold position there will be crossing traffic i call you back
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_160339-A--000000-000433 i guess six three zero taxi via november echo seven hold short of runway one six
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_162243-A--000000-000553 hotel bravo kilo hotel romeo apron hello qnh one zero two four taxi to holding position papa one
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_162243-A--000629-001188 and report ready for departure once your're clear after inbound hotel delta lima
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_163659-A--000000-000455 europa nine four kilo mike contact ground one two one decimal nine zero five good bye
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_170759-A--000007-000450 swiss one zero seven six taxi via link three echo seven hold short of runway one six
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210414_181316-A--000035-000420 lot four two zero contact ground one two one decimal nine zero five good bye
+atco2_test-set-1h_LSZH_ZURICH_ApronS_121_75MHz_20210418_075050-A--000000-000944 well there's marchall on it's way and in zurich it is handled like this all the time but it's any second with you
+atco2_test-set-1h_LSZH_ZURICH_Ground_121_905MHz_20210414_041339-A--000180-001150 echo one charlie cleared to madrid runway three two ready three november climb five thousand feet squawk three zero zero two
+atco2_test-set-1h_LSZH_ZURICH_Ground_121_905MHz_20210414_041339-B--000000-000180 echo one charlie go ahead
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_144335-A--000000-000536 fraction one zero three mike wind one four zero degrees four knots runway two eight cleared for takeoff
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_150237-A--000455-001095 air_portugal nine two six at kilo cross runway two eight then contact the apron one two one decimal seven five five
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_150237-B--000000-000438 tower hello again air_portugal nine two six approaching right two eight kilo
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_151208-A--000186-000785 bravo kilo hotel romeo tower grutzli say again taxiway kilo cross runway two eight and contact apron one two one decimal seven five five
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_155616-A--000371-000976 legend one two zero two tower hello wind one six zero degrees four knots runway one four cleared to land vacate at own discretion
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_155616-B--000010-000362 zurich tower legend one two zero two good afternoon established ils one four
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_155616-B--001006-001398 cleared to land runway one four and vacate at own discretion legend one two zero two
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_160024-A--000421-001073 legend one two zero two tower hello again cross runway two eight one juliett connect apron one two one decimal seven five five good bye
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_160024-B--000000-000407 legend one two zero two hello again on juliett approaching runway two eight
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_161248-A--000257-000605 swiss two zero six seven contact apron one two one decimal eight five five
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_161248-B--000610-000934 one two one decimal eight five five swiss two zero six seven
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_161648-A--000038-000609 finnair five delta lima vacated own discretion wind one four zero degrees five knots runway one four cleared to land
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_163642-A--000000-000597 air_nostrum seven eight juliett mike direct hello wind one eight zero degrees four knots runway one four cleared to land
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_163642-B--000597-000846 cleared to land one four air_nostrum seven eight juliett mike
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_163754-A--000001-000472 sunexpress three wind one six zero degrees four knots runway two eight cleared for takeoff
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_191440-A--000000-000350 jump_run eight zero two climb to flight level one five zero
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_194406-A--000011-000365 fraction two five zero foxtrot descend flight level nine zero
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_205041-A--000014-000509 swiss ambulance six one wind zero three zero degrees four knots runway three two cleared takeoff
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210412_205041-B--000540-000809 hi three two cleared takeoff swiss ambulance six one
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210413_040538-A--000081-000471 swiss two eight nine the wind three two zero degrees three knots runway one four you are cleared to land
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210413_053020-A--000511-001124 air_canada seven two one six tower good morning wind three five zero degrees three knots runway one four cleared to land
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210413_053020-B--000011-000495 tower guten_morgen air_canada seven two one six heavy with you we're established six miles one four
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210413_053348-A--000018-000248 air_canada seven two one six when did you see the lights
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210413_080112-A--000000-000376 wind check for runway one four three four degrees two knots
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210413_105440-A--000000-000204 swiss two zero four kilo departure bye
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210413_105440-B--000211-000409 departure good bye swiss two zero four kilo
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210413_151347-A--000009-000362 delta india victor contact apron one two one decimal seven five five tschuss
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210413_152740-A--000000-000271 swiss one eight line up and wait runway one zero
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210413_152740-B--000283-000560 line up and wait runway one zero swiss one eight
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210413_204447-A--000000-000497 swiss nine two identified climb to flight level one two zero and report passing altitude
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_055559-A--000034-000425 singapore three four six contact apron one two one decimal eight five five
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_055758-XT--000000-000484 singapore three four six contact apron one two one decimal seven five five bye bye
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_064101-A--000000-000708 foxtrot sierra foxtrot five eight four papa tower hello again actually hold position shortly
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_064502-A--000000-000468 oscar charlie kilo contact departure one two five decimal nine five five good bye
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_064502-B--000468-000730 one two five nine five five oscar papa charlie kilo
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_071700-D--000042-000472 hotel sierra kilo wind zero three zero degrees one one knots runway two cleared takeoff
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_080622-A--000381-001060 foxtrot lima hello again taxiway juliett cross runway two eight contact apron one two one decimal seven five five good day
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_080622-A--001802-001898 thank you
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_080622-B--001096-001784 taxiway juliett cross runway two eight after crossing one two one seven five five turkish six foxtrot lima
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_080802-A--000009-000529 united one three five tower hello behind lufthansa line up runway two eight behind
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_080802-B--000529-000948 united one three five behind lufthansa line up runway
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_081018-A--000000-000595 united one three five wind zero three zero degrees one zero knots runway two eight cleared takeoff
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_083710-A--000532-001519 swiss one nine seven tower guten_morgen wind zero eight zero degrees one two knots gusting one nine runway one four cleared to land vacate hotel two
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_083710-B--000016-000488 tower guten_morgen swiss one nine seven heavy rnp one four established
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_084612-A--000297-001079 sunturk nine four seven tower taxiway juliett cross runway two eight contact apron one two one decimal seven five five bye
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_084612-B--000163-000289 (-er) four seven on juliett
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_084612-G--000000-000163 ready to touchdown
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_085414-A--000000-000696 oscar echo india tango hotel tower on taxiway kilo cross runway two eight contact apron one two one decimal seven five five bye bye
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_085600-G--000378-000948 air_nostrum eight zero quebec yankee tower hello wind zero seven zero degrees right zero nine runway one four cleared to land
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_085908-A--000404-000927 arrow_jet six zero one tower on foxtrot cross runway one zero contact apron one two one decimal seven five five sorry
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_085908-B--000000-000404 zurich tower hello then arrow_jet six zero one on foxtrot
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_085908-B--000931-001215 on foxtrot cross runway one zero one two one seven five
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_085908-XT--001215-001451 alitalia five seven two
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_085932-A--000012-000474 air_nostrum eight zero quebec yankee contact apron one two one decimal eight five five
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_092731-A--000000-000724 delta hotel golf wind zero five zero degrees one two knots gusting one seven runway one four cleared to land
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_092731-B--000724-000980 cleared to land runway one four delta hotel golf
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_095149-A--000056-000372 hotel india victor whiskey three thousand five hundred feet
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_095149-B--000413-000552 hotel india victor danke
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_101140-A--000010-000529 alitalia five seven one zero seven zero three one two knots runway one zero cleared to takeoff
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_101150-A--000000-000388 hotel delta lima contact apron one two one decimal eight five five
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_112229-C--000000-000625 two hundred turkish six three two nine wind zero seven zero degrees one three gusting two zero knots runway one
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_112539-A--000008-000734 qatari zero two mike on taxiway juliett cross runway one zero contact apron one two one decimal seven five five good bye
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_112558-A--000000-000326 air_portugal nine three one charlie contact departure good bye
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_112558-B--000337-000580 departure bye air_portugal nine three one charlie thank you
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_112740-A--000010-000552 royal air_maroc three five two contact apron one two one decimal eight five five good bye
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_112740-B--000564-000882 one two one decimal eight five five good bye royal air_maroc three five two
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_123120-A--000069-000587 hotel india victor after whiskey two join wide right base runway one zero number one
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_125040-A--000000-000484 royal air_maroc three five two zurich tower good afternoon line up runway one zero report ready
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_133203-A--000000-000483 emirates eight eight wind zero four zero three is nine knots runway one zero cleared for takeoff
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_133203-B--000483-000794 cleared for takeoff one zero emirates eight eight
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_135448-A--000011-000750 hotel hotel x-ray vacacated at zero and to the right and contact apron one two one decimal seven five five bye bye
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_140139-A--000000-000750 hotel whiskey whiskey affirm vacate next right into taxi way hotel two and contact apron one two one decimal eight five five
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_142643-A--000297-000596 swiss two one eight romeo affirm vacated as convenient
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_142643-B--000013-000276 swiss two one eight romeo can we vacate via hotel two
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_144013-A--000000-000459 tango kilo alfa wind zero four zero degrees one zero knots on the one zero cleared for takeoff
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_153107-A--000013-000830 swiss airforce five two one tower grutzi and runway three four and taxi left via lima holding point runway one zero
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_153211-A--000014-000304 vista_jet four nine two no landing vacated own discretion
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_160105-A--000000-000665 hotel yankee hotel wind zero four zero degrees one one knots runway one zero cleared to land
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_160105-B--000665-000968 runway one zero cleared to land hotel yankee hotel
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_161146-A--000000-000612 hotel bravo charlie lima hotel via echo line up and wait runway one zero
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_162532-A--000013-000497 air_nostrum seven eight juliett mike zero two zero degrees one three
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_173215-D--000012-000575 hotel lima hotel wind zero one zero degrees one zero knots runway one zero cleared to land
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210414_180614-A--000000-000413 hotel four six five tower hello line up runway one zero
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210416_130649-D--000017-000651 hotel bravo papa hotel delta unknown vfr traffic without altitude indications twelve o'clock two miles crossing left to right
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210416_133803-A--000080-000346 hotel bravo sierra delta foxtrot tower hello line up runway one zero
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210416_174125-A--000000-000337 hello air_nostrum eight seven whiskey bravo zurich tower line up runway one zero
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210418_101741-D--000015-000309 swiss three three two behind challenger line up to eight behind
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210418_102439-A--000000-000600 hotel bravo yankee juliett golf good afternoon behind you lining up p_g twenty four line up runway two eight behind
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210418_131615-A--000000-000384 hotel bravo victor roger after whiskey one proceed direct sierra
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210418_131615-B--000384-000613 wilco hotel bravo victor
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210418_155559-B--000352-000842 hallo bravo whiskey zulu papa tower hello into control zone route echo clearence limit echo two
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210422_110047-A--000010-000363 rega one in case you still with me you may leave the frequency
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210424_064001-A--000008-000252 hotel uniform uniform contact departure and schone tag
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210424_064001-D--000252-000472 departure hotel uniform uniform schone tag
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210424_080552-A--000284-000612 hotel bravo papa oscar echo zurich tower go ahead
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210424_080552-B--000000-000284 zurich tower hotel bravo papa oscar echo
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210424_081042-A--000000-000413 hotel oscar echo the second traffic is now to overhead whiskey one opposite
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210424_092648-A--000000-000413 hotel delta charlie your're at the ctr frequency change approved bye bye
+atco2_test-set-1h_LSZH_ZURICH_Tower_118_1MHz_20210424_160722-A--000000-000376 sierra papa foxtrot bravo alfa tower hello hold position i'll call you back
+atco2_test-set-1h_LZIB_STEFANIK_Approach_120_9MHz_20210426_202558-A--000000-000433 november one alfa would be more affordable eurotrans one three juliett thank you
+atco2_test-set-1h_LZIB_STEFANIK_Approach_120_9MHz_20210426_203133-A--000000-000528 right so then yeah tovka one kilo would be much better eurotrans one three juliett thank you
+atco2_test-set-1h_LZIB_STEFANIK_Approach_120_9MHz_20210426_203133-A--001349-002066 recleared at tovka one kilo departure runway three initial climb five thousand feet and request push and start eurotrans one three juliett
+atco2_test-set-1h_LZIB_STEFANIK_Approach_120_9MHz_20210426_203133-B--000530-001325 eurotrans one three juliett roger so recleared via tovka one kilo departure of runway three one initial climb five thousand feet
+atco2_test-set-1h_LZIB_STEFANIK_Approach_120_9MHz_20210426_203133-B--002075-002801 eurotrans one three juliett push and start approved facing foxtrot and squawk four four zero three
+atco2_test-set-1h_LZIB_STEFANIK_Approach_120_9MHz_20210428_092625-A--000000-000301 time_air three nine seven foxtrot call me on tower frequency please
+atco2_test-set-1h_LZIB_STEFANIK_Approach_120_9MHz_20210428_092625-B--000301-000386 roger
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210423_120826-A--000000-000587 slovak airforce seven four four five frequency change approved dopocutia pekny_let
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210424_151420-A--000390-001221 b air nine four one stefanik tower pekne_popoludnie wind three one zero degrees eight knots variable between two seven zero and three three zero degrees runway three one cleared to land
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210424_151420-B--000000-000372 dobre_popoludnie stefanik tower b air nine four one ils three one
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210424_151420-B--001234-001496 runway three one cleared to land b air nine four one
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210425_120446-B--000000-000459 taxi holding point three one via foxtrot cross runway zero four slovak government zero zero four
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210425_122209-A--000440-001143 topjet two zero two stefanik tower dobry den wind three one zero degrees two one knots runway three one clear to land
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210425_122209-B--000000-000430 stefanik tower ahoj topjet two zero two established final track rnp three one
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210425_122209-B--001147-001387 runway three one cleared to land topjet two zero two
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210425_130418-A--000010-000671 qnh one zero one eight after keep the proceeding to victor
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210426_132814-A--000000-000971 stefanik tower topjet four zero one dobry den apron charlie in front of the hangar ready for startup cleared destination ostrava lima on board qnh one zero one seven
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210426_203652-B--000000-000638 holding point runway three one via foxtrot and cross runway zero four eurotrans two one correction one three juliett thank you
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210427_143012-A--000000-000444 stefanik tower oscar mike charlie india alfa request
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210427_143012-B--000444-000574 yes go ahead
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210427_143155-A--000659-001284 oscar mike charlie india alfa runway one three cleared to land wind one three zero degrees eight knots
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210427_143155-B--000000-000651 stefanik tower oscar mike charlie india alfa final runway one three oscar mike charlie india alfa
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210427_162200-A--000000-000403 b air seven one two taxi via delta line up runway zero four
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210427_162200-B--000409-000661 via delta line up zero four b air seven one two
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210427_163922-A--000271-000756 roger just traffic is on your eleven o'clock one mile
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210427_163922-B--000000-000258 looking out for a traffic oscar mike kilo lima lima
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210428_203205-B--000000-000574 startup pushback approved position to foxtrot squawk four four zero seven eurotrans one three juliett
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210429_075711-A--000429-000700 slovak government zero zero four stefanik tower dobre_rano
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210429_075711-A--001257-002784 slovak government zero zero four information mike time five seven qnh one zero zero eight cleared to kosice from runway one three via nitra one yankee departure initially climb altitude five thousand feet startup approved squawk six seven four six
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210429_075711-B--000000-000415 stefanik tower slovak government zero zero four dobre_rano
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210429_075711-B--000715-001249 our stand information lima one zero zero seven ready for startup clearance destination kosice
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210429_202823-A--000000-000372 eurotrans one three juliett startup approved own discretion
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210429_202823-B--000383-000651 startup own discretion eurotrans one three juliett
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210429_203102-A--000545-000831 roger squawk four four zero four
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210429_203102-B--000000-000540 two zero three six thanks for your help one three juliett start and push and start call you for taxi
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210430_000651-B--000000-000480 eurotrans five three three five approaching fox one six ready for departure
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210430_104342-B--000000-000376 stefanik tower good day austrian one four one one ils three one
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210430_150028-A--000000-000561 roger position start approved position five foxtrot and squawk four four two three for wizz_air six two seven six
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210430_151209-A--000011-000646 stefanik tower dobry den burg six nine two lima stop established runway three one six point five dme
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210430_151209-B--000650-001002 air_hamburg six nine two lima stefanik tower dobry den
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210430_151209-B--001006-001963 wind two two zero degrees five knots variable between one seven zero and two three zero degrees maximum one zero minimum three runway three one cleared to land
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210430_155946-A--000000-000385 oscar kilo alfa golf lima squad four six seven four six
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210430_155946-B--000385-000507 six seven four six
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210430_181207-A--000000-000625 oscar golf echo roger descend to traffic altitude one thousand five hundred feet
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210430_181207-B--000638-001060 start descending one thousand five hundred feet altitude oscar mike alfa golf echo
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210430_181535-A--000000-000734 oscar golf echo continue to final runway two two traffic is just now before shortly before landing
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210430_203034-B--000000-000612 push and start approved on position three foxtrot on squawk four four zero two eurotrans one three juliett
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210430_203041-A--000000-000252 one three juliett correction position two foxtrot
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210430_203041-B--000252-000509 two foxtrot eurotrans one three juliett
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210502_141218-A--000011-000362 stefanik tower pekne_popoludnie tatra six one three establish ils three one
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210502_141218-A--001306-001563 runway three one clear to land tatra six one three
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210502_141218-A--001852-002001 after landing via delta six one three
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210502_141218-B--000376-001285 tatra six one three dobre_popoludnie stefanik tower runway three one cleared to land wind three zero zero degrees one nine knots maximum three three knots
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210502_141218-B--001576-001835 and after landing vacate via delta
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210503_131815-A--000009-000373 delta bravo bravo line up runway three one report ready for departure
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210503_131815-A--000805-000852 roger
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210503_131815-B--000391-000802 delta bravo bravo lining up runway three one we are ready for departure
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210503_202731-B--000000-000864 stefanik tower oscar mike echo lima echo altitude six thousand feet and descending to two thousand feet
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210503_202731-B--000908-002110 we would be at about victor in fourty seconds and requesting approach information information quebec qnh one zero two zero
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210503_203710-A--000000-000468 oscar mike echo lima echo taxi between anchors via foxtrot
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210503_203710-B--000488-000941 taxi between anchors via foxtrot oscar mike echo lima echo
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210503_204845-A--000000-000444 eurotrans one three juliett taxi to holding point runway zero four via alfa delta
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210503_204845-C--000444-000811 alfa delta holding point zero four eurotrans one three juliett
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210504_120242-A--000000-000509 hotel six zero three taxi to holding point runway one three via delta foxtrot
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210504_205033-A--000321-001229 good evening eurotrans one three juliett startup and pushback approved position to foxtrot squawk four four two five
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210504_205033-B--000000-000308 eurotrans one three juliett request push and start
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210504_205033-B--001246-001912 squawk four four two five and start and push pre- approved position fox- two foxtrot
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210505_073328-A--000000-000649 dark_blue five four romeo stefanik tower dobre_rano runway three one cleared to land wind zero eight zero degrees six knots
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210505_073328-B--000655-000888 right three one cleared to land dark_blue five four romeo
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210505_093242-B--000000-000587 stefanik tower dobry den elite_jet eight zero one crossing two right base runway one three
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210505_120635-A--000000-000548 november four nine x-ray lima taxi via delta line up zero four report ready
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210505_120635-B--000548-001023 via delta line up zero four call you when ready november four nine x-ray lima
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210505_121412-B--000000-000399 elite_jet two zero one and via foxtrot line up three one report ready
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210505_145115-A--000028-000428 topjet four zero two via delta foxtrot ten three three
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210505_145115-B--000442-000757 delta foxtrot ten three three topjet four zero two
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210505_173822-A--000418-000926 two eight zero degrees one one knots maximum one eight minimum six knots
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210505_173822-B--000002-000398 cleared to land runway three one and please say again the wind
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210505_224858-B--000000-000523 runway three one cleared to land we copied topjet seven zero four
+atco2_test-set-1h_LZIB_STEFANIK_Tower_118_3MHz_20210505_225241-A--000000-000312 elite_jet seven zero four taxi via delta to apron charlie
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210427_042838-D--000024-000323 runway one six right cleared to land pass seven six seven
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210427_063034-A--000174-000470 contract nine twenty three heavy sydney tower good day
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210427_063034-B--000000-000174 turning air cross nine twenty three heavy
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210427_090118-A--000000-000446 sydney tower good evening singapore seventy two ninety eight is one six right
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210427_202441-A--000302-000518 hello american seven three heavy sydney tower good morning
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210427_202441-D--000036-000275 tower american seven three heavy ten miles three voila
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210428_013626-A--000000-000221 tower good day jetstar seven sixty three
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210428_013626-B--000221-000479 jetstar seven sixty three sydney to-
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210428_020602-A--000000-000220 tower good day rex sixty four sixty four
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210428_020602-B--000220-000525 rex sixty four sixty four sydney tower good afternoon
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210429_013422-A--000310-000561 jetstar seven forty six sydney tower
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210429_013422-B--000000-000310 sydney tower good morning jetstar seven forty six established
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210430_044251-A--000314-000711 rex sixty one seventy five sydney tower good afternoon
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210430_044251-B--000090-000270 sydney tower rex sixty one seventy five
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210430_215820-A--000000-000877 continue approach for connie eight three five answer with mike i think we'll be able if we can make it it's probably gonna be golf or golf one for connie eight three five
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210430_215820-B--000877-001069 connie eight three five copy
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210430_224017-A--000000-000261 sydney tower good day qlink four zero two
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210430_224017-C--000261-000535 qlink four zero two sydney tower good morning
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210501_014446-A--000444-000799 emirates nine two fourty two heavy sydney tower good afternoon continue approach
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210501_014446-B--000041-000428 tower good afternoon emirates nine two four two cleared ils three four left seven miles final
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210501_084307-B--000012-000537 roger continue approach expect to land vacate golf dynasty zero five one
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210501_090436-A--000000-000603 sydney tower evening qantas seventy seven zero one now at three international
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210501_200237-B--000000-000286 twinjet five zero on a short delay waiting on our release from the back
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_004327-A--000000-000268 china_southern three twenty six contact departure
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_004327-B--000288-000508 contact departure china_southern three two six
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_012007-B--000000-000676 runway three four left cleared to land then request above three two bravo four if available jetstar four zero nine
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_012016-A--000000-000297 jetstar four zero nine approved route to bravo four
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_012016-C--000305-000536 approved bravo four thank you jetstar four zero nine
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_012942-A--000225-000392 jetstar seven six three sydney ciao
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_012942-B--000056-000204 tower jetstar seven six three
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_024039-A--000000-000276 rex sixty eight sixty eight contact departure
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_024039-B--000289-000521 departure rex sixty eight sixty eight
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_034700-A--000197-000420 qantas nine ninety four tower good day
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_034700-B--000000-000184 good day qantas nine ninety four
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_040816-A--000188-000376 qantas six forty two sydney tower good day
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_040816-B--000000-000188 sydney tower qantas six forty two
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_041017-D--000009-000219 runway three four left cleared to land runway six forty three
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_041102-A--000284-000523 jetstar seven sixty seven sydney tower
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_041102-B--000008-000271 sydney tower jetstar seven sixty seven
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_043414-A--000212-000434 qantas five twenty nine sydney tower
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_043414-B--000000-000208 sydney tower good day qantas five twenty nine
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_055020-B--000035-000363 tower good day new zealand two thirty one seven charlie three four left
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_062227-A--000356-000785 qatari six tango papa heavy sydney tower good day continue approach
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_062227-B--000000-000347 tower good evening qatari six tango papa ils three four left
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_063423-B--000031-000409 runway three four left cleared to land quantas one forty six
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_074234-D--000003-000465 roger cleared to land runway three four left exit on the high speed on right
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_080227-B--000000-000534 vacate golf runway three four left cleared to land air_china six one three
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_083521-A--000031-000300 bauhinia two zero one eight contact departure good night
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_083521-B--000300-000589 contact departure good night bauhinia two zero one eight
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_114326-B--000056-000400 sydney tower good evening jetstar six seventy one final runway three four left
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_211431-A--000000-000246 jetstar seven eighty four contact departure
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_211431-B--000257-000486 jetstar seven eighty four good morning
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_211912-A--000000-000180 jetstar nine twelve contact departure
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_211912-B--000199-000319 jetstar nine twelve
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_235050-A--000324-000909 vietnam seven seven three heavy sydney tower good morning continue approach threshold wind two seven zero degrees seven knots
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210502_235050-B--000000-000324 tower vietnam seven seven three good morning
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_005135-A--000000-000484 continue approach three four eleven vacate via alfa two singapore two thirty one
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_055244-B--000000-000388 tower bauhinia two zero one seven established ils three four left
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_073426-B--000000-000376 runway three four left cleared to land vacate bravo three jetstar five twenty
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_075331-A--000224-000446 rex sixty four seventy two sydney tower
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_075331-B--000020-000208 sydney tower rex sixty four seventy two
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_075426-B--000024-000420 hello sydney good evening jetstar four seventy five climbing flight level two eight zero
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_080253-A--000283-000528 qantas seventy five twenty eight heavy sydney tower
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_080253-B--000000-000272 sydney tower evening qantas seventy five twenty eight heavy
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_083640-A--000227-000420 jetstar five twenty two sydney tower
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_083640-A--000420-000760 qlink forty two delta runway three four left cleared for takeoff
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_083640-B--000000-000227 sydney tower good day jetstar five twenty two
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_084834-B--000028-000463 sydney tower good evening dynasty zero five five seven miles runway zero s- runway three four left
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_121431-B--000000-000413 one six right cleared to land and understood qantas four ninety eight
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_122443-B--000000-000497 tower united twenty twelve is just outside gala for one six right
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_201130-B--000000-000413 sydney tower good morning american seventy three ils three four left
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_211113-B--000028-000271 runway one six right cleared to land velocity eight zero three
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_223154-A--000000-000444 jetstar seven six one wind is calm runway one six right cleared to land
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210503_223154-B--000444-000721 cleared to land one six right jetstar seven sixty one
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210504_002640-A--000005-000544 qantas four twenty six wind two six zero degrees eight knots runway one six right cleared to land
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210504_002640-B--000545-000856 runway one six right cleared to land four twenty six
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210504_004629-B--000041-000262 runway one six right cleared to land jetstar five zero eight
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210504_011805-B--000000-000248 one six right cleared to land qlink two zero six delta
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210504_041006-B--000000-000383 continue approach runway one six right china_eastern seven seven nine one
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210504_044333-B--000003-000359 two seven five and four knots qantas four forty six
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210504_065016-A--000428-000883 china_southern three zero one heavy sydney tower good afternoon
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210504_065016-B--000000-000415 tower good afternoon china_southern three zero one established ils one six right
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210504_065130-A--000000-000376 cleared to land runway one six right china_southern three zero one
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210504_071422-A--000000-000273 one six right cleared to land rex sixty one thirty four
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210504_090653-B--000000-000324 runway one six right cleared to land qantas seventy seven zero one
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210504_093243-B--000000-000458 tower connie eight thirty five on the ils one six three
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210504_213748-A--000006-000611 korean_air one two one wind two four zero degrees five knots runway one six right cleared to land
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210504_213748-B--000636-001018 runway one six right cleared to land korean_air one two one heavy
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210504_232546-B--000016-000250 cleared to land runway one six five qjet fifteen zero four
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210505_041424-B--000000-000235 runway one six right cleared to land qantas four forty four
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210505_054947-A--000457-000716 fedex seventy seven heavy sydney tower good day
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210505_054947-B--000000-000457 sydney tower good afternoon fedex seventy seven heavy inbound ils runway one six right
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210505_113531-B--000000-000273 one six right cleared to land qantas six one fifty eight
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210505_121757-A--000000-000287 one six right cleared to land jet_ex seven four three four
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210505_124859-A--000642-000921 cleared to land runway one six right call us seventy two twenty one
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210505_203052-B--000000-000535 tower american seventy three approaching igala runway one six right eight ils
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210505_203701-B--000036-000290 one six right cleared to land qantas seven seven zero two
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210505_204538-B--000042-000514 tower good morning singapore seven two seven four heavy ils one three zero one six right
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210505_214612-B--000000-000363 sydney tower srilankan six zero six back with you ils one six right
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210505_224723-D--000012-000245 runway one six right cleared to land holding point seven nine
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210505_233332-B--000000-000725 sydney tower good day china_eastern seven five six one establish our localizer runway one six right
+atco2_test-set-1h_YSSY_SYDNEY_Tower_120_5MHz_20210505_234913-B--000000-000324 runway one six right cleared to land malaysian one twenty three

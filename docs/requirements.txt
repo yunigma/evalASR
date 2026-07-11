@@ -1,0 +1,4 @@
+# conda create -n evalerrors_env python=3.11
+# conda activate evalerrors_env
+texterrors==1.1.8
+spacy

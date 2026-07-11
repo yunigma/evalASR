@@ -1,0 +1,27 @@
+# Notebooks (local scratch/experimentation, not part of the library)
+evaluation_tool.ipynb
+semdist_playground.ipynb
+
+# Generated example run output
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Test / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.env
+.venv/
+venv/
+
+# OS
+.DS_Store
